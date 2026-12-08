@@ -1,0 +1,6 @@
+[
+  { "name": "1-live-play.jpg", "query": "?shot=cover&seed=1" },
+  { "name": "2-rival.jpg", "query": "?shot=rival&seed=1" },
+  { "name": "3-goal.jpg", "query": "?shot=goal&seed=1" },
+  { "name": "4-champions.jpg", "query": "?shot=champions&seed=1" }
+]
